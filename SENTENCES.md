@@ -16,6 +16,7 @@
 | --- | --- | --- | --- |
 | 1 | 탁자 위에 있는 그 책은 내 여동생 것이다 | The book on the table belongs to my sister. | 2026-11-30 |
 | 2 | 할머니가 쓰신 그 편지는 아직 상자 안에 남아 있다 | The letter written by my grandmother still remains in the box. | 2026-11-30 |
+| 3 | 현관문 열쇠는 내 가방 안에 있다 | The keys for the front door are in my bag. | 2026-12-01 |
 
 ---
 
@@ -80,5 +81,62 @@
 - `written` /ˈrɪtn̩/ — t가 거의 안 들린다. "리튼"보다 "리은"에 가깝다
 - `remains in` — 연음된다. /rɪˈmeɪnz‿ɪn/ "리메인진"
 - 강세는 `LETter` · `GRANDmother` · `reMAINS` · `BOX`. `by my`는 둘 다 약하게 흘린다
+
+---
+
+### 3. The keys for the front door are in my bag.
+
+```
+/ðə ˈkiz fər ðə ˈfrʌnt ˈdɔr ər ɪn maɪ ˈbæɡ/
+```
+
+| | |
+| --- | --- |
+| 뼈대 | **The keys are** — 이것만으론 문장이 안 된다 |
+| 동사 | `are` /ər/ 있다. 주어 `The keys`가 복수라 `is`가 아니라 `are` |
+| 문장 구조 | 1형식 (주어 + be동사 + 장소) |
+| 걷어낸 덩어리 | `for the front door` (전치사구) · `in my bag` (전치사구) |
+
+**be동사는 뼈대만으로 문장이 안 된다**
+
+```
+The letter remains.   ← 말이 된다 (일반동사는 뜻이 완결됨)
+The keys are.         ← 말이 안 된다 (be동사는 뒤에 뭐가 와야 함)
+```
+
+수 일치 방식도 일반동사와 반대다.
+
+| | 단수 | 복수 |
+| --- | --- | --- |
+| 일반동사 | The key remain**s** | The keys remain |
+| be동사 | The key **is** | The keys **are** |
+
+**조립 사다리**
+
+```
+1단계  뼈대                →  The keys are
+2단계  + 내 가방 안에        →  The keys are in my bag
+3단계  + 현관문             →  The keys for the front door are in my bag.
+```
+
+**걸린 곳 2가지**
+
+1. `in the bag` 이라고 썼다. 한국어가 "**내** 가방"이었으므로 `my bag`.
+   한국어는 소유격을 자주 생략한다("가방 어디 있어?" → `Where is my bag?`).
+   → **영어 명사는 혼자 못 선다.** 앞에 `a / the / my / your` 중 하나가 꼭 온다.
+
+2. `the font of door` 라고 썼다. 철자(`front`)도 틀렸지만 더 중요한 건 `of`를 넣은 것.
+   영어는 명사 두 개를 그냥 붙인다 — `front door`, `car key`, `coffee cup`.
+   한국어 "현관문**의**"의 "의"를 `of`로 옮기고 싶어지는 자리다.
+
+**잘한 것** — `are` 바로 앞에 `door`(단수)가 있는데도 `is`로 끌려가지 않았다.
+`for the front door`가 전치사구인 걸 봤기 때문. 전치사 뒤 명사는 주어가 못 된다.
+
+**발음 포인트**
+
+- `keys` /kiz/ — 끝이 z. "키스"가 아니라 "키즈"
+- `front` /frʌnt/ — "프론트"가 아니라 "프런트"
+- `door are` — 연음된다. /ˈdɔr‿ər/ "도러"
+- 강세는 `KEYS` · `FRONT door` · `BAG`. `for the`는 약하게 흘린다
 
 ---

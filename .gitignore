@@ -1,0 +1,11 @@
+# 환경변수 (실제 키가 들어있으므로 절대 커밋하지 않음)
+.env
+.env.local
+.env.*.local
+
+# 의존성
+node_modules/
+
+# 로그 / OS 파일
+*.log
+.DS_Store

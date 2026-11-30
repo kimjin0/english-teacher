@@ -139,6 +139,8 @@ The man (who lives next door) works at a bank.
 
 **[문장 기록](SENTENCES.md)** — 세 패스를 끝낸 문장을 쌓아두는 곳
 
+**[소리 내어 복습하기](https://claude.ai/artifact/LeRsiCHy4L2rh8D22q29v2)** — 같은 문장을 듣는 페이지. 3패스(말하기)에 쓴다
+
 문장마다 뼈대·발음·조립 사다리·걸린 곳을 남긴다. 맨 위 표는 한국어만 보고 영어를 만드는 복습용이다.
 
 ### 문제를 풀면 나오는 해설

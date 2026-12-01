@@ -17,42 +17,15 @@
 
 | # | 한국어 | 영어 | 날짜 |
 | --- | --- | --- | --- |
-| 1 | 탁자 위에 있는 그 책은 내 여동생 것이다 | The book on the table belongs to my sister. | 2026-11-30 |
-| 2 | 할머니가 쓰신 그 편지는 아직 상자 안에 남아 있다 | The letter written by my grandmother still remains in the box. | 2026-11-30 |
-| 3 | 현관문 열쇠는 내 가방 안에 있다 | The keys for the front door are in my bag. | 2026-12-01 |
-| 4 | 도서관에서 빌린 그 책들은 내 책상 위에 있다 | The books borrowed from the library are on my desk. | 2026-12-02 |
+| 1 | 할머니가 쓰신 그 편지는 아직 상자 안에 남아 있다 | The letter written by my grandmother still remains in the box. | 2026-11-30 |
+| 2 | 현관문 열쇠는 내 가방 안에 있다 | The keys for the front door are in my bag. | 2026-12-01 |
+| 3 | 도서관에서 빌린 그 책들은 내 책상 위에 있다 | The books borrowed from the library are on my desk. | 2026-12-02 |
 
 ---
 
 ## 상세
 
-### 1. The book on the table belongs to my sister.
-
-```
-/ðə ˈbʊk ɑn ðə ˈteɪbl̩ bɪˈlɔŋz tə maɪ ˈsɪstər/
-```
-
-| | |
-| --- | --- |
-| 뼈대 | **The book belongs** — 그 책은 ~의 것이다 |
-| 동사 | `belongs` /bɪˈlɔŋz/ 속하다, ~의 것이다. 주어 `The book`이 3인칭 단수라 `-s` |
-| 문장 구조 | 1형식 (주어 + 동사). `to my sister`는 목적어가 아니라 전치사구 |
-| 걷어낸 덩어리 | `on the table` (전치사구) — 어느 책인지 설명 |
-
-**조립 사다리**
-
-```
-1단계  그 책은 ~의 것이다          →  The book belongs
-2단계  그 책은 내 여동생 것이다      →  The book belongs to my sister
-3단계  탁자 위에 있는 그 책은        →  The book on the table belongs to my sister.
-```
-
-**걸린 곳** — `belong`은 목적어를 바로 못 받는다. `belongs my sister`가 아니라 `belongs to my sister`.
-한국어 "~의 것이다"에는 조사가 숨어 있어서 영어에서 `to`를 빠뜨리기 쉽다.
-
----
-
-### 2. The letter written by my grandmother still remains in the box.
+### 1. The letter written by my grandmother still remains in the box.
 
 ```
 /ðə ˈlɛtər ˈrɪtn̩ baɪ maɪ ˈgrænmʌðər ˈstɪl rɪˈmeɪnz ɪn ðə ˈbɑks/
@@ -88,7 +61,7 @@
 
 ---
 
-### 3. The keys for the front door are in my bag.
+### 2. The keys for the front door are in my bag.
 
 ```
 /ðə ˈkiz fər ðə ˈfrʌnt ˈdɔr ər ɪn maɪ ˈbæɡ/
@@ -145,7 +118,7 @@ The keys are.         ← 말이 안 된다 (be동사는 뒤에 뭐가 와야 �
 
 ---
 
-### 4. The books borrowed from the library are on my desk.
+### 3. The books borrowed from the library are on my desk.
 
 ```
 /ðə ˈbʊks ˈbɔroʊd frəm ðə ˈlaɪbrɛri ər ɑn maɪ ˈdɛsk/

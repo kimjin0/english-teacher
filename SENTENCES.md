@@ -20,6 +20,7 @@
 | 1 | 탁자 위에 있는 그 책은 내 여동생 것이다 | The book on the table belongs to my sister. | 2026-11-30 |
 | 2 | 할머니가 쓰신 그 편지는 아직 상자 안에 남아 있다 | The letter written by my grandmother still remains in the box. | 2026-11-30 |
 | 3 | 현관문 열쇠는 내 가방 안에 있다 | The keys for the front door are in my bag. | 2026-12-01 |
+| 4 | 도서관에서 빌린 그 책들은 내 책상 위에 있다 | The books borrowed from the library are on my desk. | 2026-12-02 |
 
 ---
 
@@ -141,5 +142,63 @@ The keys are.         ← 말이 안 된다 (be동사는 뒤에 뭐가 와야 �
 - `front` /frʌnt/ — "프론트"가 아니라 "프런트"
 - `door are` — 연음된다. /ˈdɔr‿ər/ "도러"
 - 강세는 `KEYS` · `FRONT door` · `BAG`. `for the`는 약하게 흘린다
+
+---
+
+### 4. The books borrowed from the library are on my desk.
+
+```
+/ðə ˈbʊks ˈbɔroʊd frəm ðə ˈlaɪbrɛri ər ɑn maɪ ˈdɛsk/
+```
+
+| | |
+| --- | --- |
+| 뼈대 | **The books are** |
+| 동사 | `are` — 주어 `The books`가 복수 |
+| 문장 구조 | 1형식 (주어 + be동사 + 장소) |
+| 걷어낸 덩어리 | `borrowed from the library` (분사구) · `on my desk` (전치사구) |
+
+**조립 사다리**
+
+```
+1단계  그 책들은 있다              →  The books are
+2단계  + 내 책상 위에              →  The books are on my desk
+3단계  + 도서관에서 빌린            →  The books borrowed from the library are on my desk.
+```
+
+**걸린 곳 — be동사가 사라진다 (오늘의 핵심)**
+
+`are`를 세 번 빠뜨렸다. 복습에서 한 번, 오늘 문장 첫 시도에서 한 번, 그 전에도 한 번.
+
+원인은 한국어 어순이다.
+
+```
+한국어   열쇠는  [내 가방 안에]  있다      ← "있다"가 맨 끝
+영어     The keys  are  [in my bag]      ← 장소보다 먼저
+```
+
+한국어는 "~에"를 쓰고 나면 다 쓴 느낌이 든다. "있다"를 아직 안 썼는데도.
+그래서 장소를 먼저 쓰면 동사 자리를 건너뛰게 된다.
+
+**해결책은 사다리다.** 1단계에서 `The books are`를 먼저 써 놓으면 `are`가 사라질 수 없다. 이미 종이에 있으니까.
+사다리를 건너뛰고 한 번에 쓰려 하면 수식어가 동사 자리를 묻는다.
+
+> 분해 패스에서는 `are`를 찾아냈는데 조립에서는 빠뜨렸다.
+> 찾는 능력과 쓰는 능력이 다르다는 증거다.
+
+**be동사 세 형태**
+
+| 주어 | be동사 |
+| --- | --- |
+| I | am |
+| He / She / It · 단수 명사 | is |
+| You / We / They · 복수 명사 | are |
+
+**그 밖에 걸린 곳**
+
+- `on the desk` → `on my desk`. 소유격 누락이 3일째 반복된다(`the bag`, `the desk` ×2).
+  → 명사 쓰기 전에 "이거 누구 거지?" 묻는 습관. 답이 있으면 `my/your/his`, 없으면 `the/a`.
+- `from the library borrowed` → `borrowed from the library`. 분사가 덩어리 맨 앞에 선다.
+  어제 `written by my grandmother`와 같은 순서다.
 
 ---

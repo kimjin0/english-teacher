@@ -24,6 +24,16 @@
 | 5 | 그 아이들은 학교에 있다 | The children are at school. | 2026-12-03 |
 | 6 | 내 신발은 문 옆에 있다 | My shoes are next to the door. | 2026-12-03 |
 | 7 | 그 고양이는 내 의자 위에 있다 | The cat is on my chair. | 2026-12-03 |
+| 8 | 내 가방은 의자 아래 있다 | My bag is under the chair. | 2026-12-03 |
+| 9 | 그 창문들은 열려 있다 | The windows are open. | 2026-12-03 |
+| 10 | 우리 차는 주차장에 있다 | Our car is in the parking lot. | 2026-12-03 |
+| 11 | 그 편지는 내 주머니 안에 있다 | The letter is in my pocket. | 2026-12-03 |
+| 12 | 그 학생들은 교실에 있다 | The students are in the classroom. | 2026-12-03 |
+| 13 | 내 부모님은 집에 계신다 | My parents are at home. | 2026-12-03 |
+| 14 | 그 우산은 문 뒤에 있다 | The umbrella is behind the door. | 2026-12-03 |
+| 15 | 그녀의 열쇠들은 탁자 위에 있다 | Her keys are on the table. | 2026-12-03 |
+| 16 | 그 커피는 아직 뜨겁다 | The coffee is still hot. | 2026-12-03 |
+| 17 | 그의 사무실은 3층에 있다 | His office is on the third floor. | 2026-12-03 |
 
 ---
 
@@ -223,5 +233,62 @@ chair                       (X)  비어도 안 된다
 
 하나를 잡으면 하나가 빠지는 건 문법을 몰라서가 아니라 **한 번에 들 수 있는 양을 넘었기 때문**이다.
 당분간 6단어 안에서 반복한다. 길이는 동사가 자동으로 나온 뒤에 늘린다.
+
+---
+
+### 8~17. 반복 훈련 첫날 (1주차 4일)
+
+하루 4문장에서 10문장으로 늘린 첫날. 길이는 6단어로 고정했다.
+
+```
+My bag is under the chair.             The students are in the classroom.
+The windows are open.                  My parents are at home.
+Our car is in the parking lot.         The umbrella is behind the door.
+The letter is in my pocket.            Her keys are on the table.
+The coffee is still hot.               His office is on the third floor.
+```
+
+**결과**
+
+| | |
+| --- | --- |
+| 동사 포함 | **10/10** — 사흘간 빠지던 be동사가 하나도 안 빠졌다 |
+| 소유격 | 해결 — `We cars`/`She keys`를 1회 교정 후 `our`/`her`/`his` 전부 맞힘 |
+| is / are | 4/6 |
+| 관사 | 아직 — `the`가 계속 빠진다 |
+
+**"그"가 사람이 아니다 (오늘의 핵심)**
+
+`He students`라고 쓴 데서 드러났다. 한국어 "그"가 두 가지로 쓰이기 때문이다.
+
+```
+그 + 명사      →  the      그 커피 = the coffee, 그 학생들 = the students
+그의 + 명사    →  his      그의 사무실 = his office
+```
+
+"그" 혼자면 **어느 것인지 가리키는 말**이고, "그의"라야 **누구 것인지**가 된다.
+
+**주격과 소유격은 모양이 아예 다르다**
+
+| 주격 | 소유격 | | 주격 | 소유격 |
+| --- | --- | --- | --- | --- |
+| I | my | | we | our |
+| you | your | | they | their |
+| he | his | | she | her |
+
+**s가 없는 복수**
+
+`The children is`라고 썼다. 모양은 단수 같지만 여럿이다.
+
+```
+child → children      man → men
+person → people       woman → women
+```
+
+**그 밖에**
+
+- `The windows are opend` → `open`. "열려 있다"는 상태라 형용사 `open`.
+- `at the parking lot` → `in the parking lot`. 주차장은 안쪽이라 `in`.
+- `His office is third floor` → `is on the third floor`. 층에는 `on`이 붙는다.
 
 ---

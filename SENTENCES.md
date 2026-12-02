@@ -20,6 +20,10 @@
 | 1 | 할머니가 쓰신 그 편지는 아직 상자 안에 남아 있다 | The letter written by my grandmother still remains in the box. | 2026-11-30 |
 | 2 | 현관문 열쇠는 내 가방 안에 있다 | The keys for the front door are in my bag. | 2026-12-01 |
 | 3 | 도서관에서 빌린 그 책들은 내 책상 위에 있다 | The books borrowed from the library are on my desk. | 2026-12-02 |
+| 4 | 내 전화기는 탁자 위에 있다 | My phone is on the table. | 2026-12-03 |
+| 5 | 그 아이들은 학교에 있다 | The children are at school. | 2026-12-03 |
+| 6 | 내 신발은 문 옆에 있다 | My shoes are next to the door. | 2026-12-03 |
+| 7 | 그 고양이는 내 의자 위에 있다 | The cat is on my chair. | 2026-12-03 |
 
 ---
 
@@ -173,5 +177,51 @@ The keys are.         ← 말이 안 된다 (be동사는 뒤에 뭐가 와야 �
   → 명사 쓰기 전에 "이거 누구 거지?" 묻는 습관. 답이 있으면 `my/your/his`, 없으면 `the/a`.
 - `from the library borrowed` → `borrowed from the library`. 분사가 덩어리 맨 앞에 선다.
   어제 `written by my grandmother`와 같은 순서다.
+
+---
+
+### 4~7. 짧은 반복 (1주차 4일)
+
+9단어 문장에서 하나를 잡으면 하나가 빠졌다. 길이를 6단어로 줄이자 동사가 나오기 시작했다.
+
+```
+My phone is on the table.          /maɪ ˈfoʊn ɪz ɑn ðə ˈteɪbl̩/
+The children are at school.        /ðə ˈtʃɪldrən ər ət ˈskul/
+My shoes are next to the door.     /maɪ ˈʃuz ər ˈnɛkst tə ðə ˈdɔr/
+The cat is on my chair.            /ðə ˈkæt ɪz ɑn maɪ ˈtʃɛr/
+```
+
+**걸린 곳 — 관사가 새 약점으로 올라왔다**
+
+| 쓴 것 | 맞는 것 | 무엇이 문제인가 |
+| --- | --- | --- |
+| `There is children` | `The children are` | 한국어 주어를 그대로 쓴다. `There is ~`는 주어가 There로 가버린다 |
+| `at the school` | `at school` | 학교·집·직장은 관사 없이 — `at school`, `at home`, `at work` |
+| `next to door` | `next to the door` | 명사 앞이 비었다 |
+| `on the my chair` | `on my chair` | 관사와 소유격을 둘 다 넣었다 |
+
+**명사 앞자리 규칙 — 하나만 들어간다**
+
+```
+the chair      그 의자      (O)
+my chair       내 의자      (O)
+the my chair                (X)  둘 다는 안 된다
+chair                       (X)  비어도 안 된다
+```
+
+`a/the`와 `my/your/his`는 같은 자리를 놓고 경쟁한다. **반드시 하나, 하나만.**
+
+**오늘의 발견 — 길이가 문제다**
+
+```
+9단어   The books borrowed from the library are on my desk.
+        → are를 넣으면 the library가 빠지고, the library를 넣으면 are가 빠진다
+
+6단어   My phone is on the table.
+        → 한 번에 나온다
+```
+
+하나를 잡으면 하나가 빠지는 건 문법을 몰라서가 아니라 **한 번에 들 수 있는 양을 넘었기 때문**이다.
+당분간 6단어 안에서 반복한다. 길이는 동사가 자동으로 나온 뒤에 늘린다.
 
 ---

@@ -34,6 +34,13 @@
 | 15 | 그녀의 열쇠들은 탁자 위에 있다 | Her keys are on the table. | 2026-12-03 |
 | 16 | 그 커피는 아직 뜨겁다 | The coffee is still hot. | 2026-12-03 |
 | 17 | 그의 사무실은 3층에 있다 | His office is on the third floor. | 2026-12-03 |
+| 18 | 그 아이들은 교실에 있다 | The children are in the classroom. | 2026-12-03 |
+| 19 | 내 가방은 문 뒤에 있다 | My bag is behind the door. | 2026-12-03 |
+| 20 | 그 물은 아주 차갑다 | The water is very cold. | 2026-12-03 |
+| 21 | 그 사람들은 버스 안에 있다 | The people are on the bus. | 2026-12-03 |
+| 22 | 그녀의 신발은 침대 아래 있다 | Her shoes are under the bed. | 2026-12-03 |
+| 23 | 그 돈은 내 지갑 안에 있다 | The money is in my wallet. | 2026-12-03 |
+| 24 | 그 남자는 사무실에 있다 | The man is at the office. | 2026-12-03 |
 
 ---
 
@@ -290,5 +297,57 @@ person → people       woman → women
 - `The windows are opend` → `open`. "열려 있다"는 상태라 형용사 `open`.
 - `at the parking lot` → `in the parking lot`. 주차장은 안쪽이라 `in`.
 - `His office is third floor` → `is on the third floor`. 층에는 `on`이 붙는다.
+
+---
+
+### 18~24. 반복 훈련 둘째 날 (1주차 5일)
+
+관사와 is/are만 보기로 하고 낸 10문장. 그중 3개는 전날 틀린 문장을 그대로 다시 냈다.
+
+```
+The windows are open.          (재시험)   The people are on the bus.
+The children are in the classroom.        Her shoes are under the bed.
+The coffee is still hot.       (재시험)   The money is in my wallet.
+My bag is behind the door.                Our car is in the parking lot.  (재시험)
+The water is very cold.                   The man is at the office.
+```
+
+**결과 — 9/10**
+
+| | |
+| --- | --- |
+| 관사 | **10/10** — 전날 4회 틀리던 자리가 하나도 안 틀렸다 |
+| is / are | 9/10 — `children are`, `people are`, `coffee is` 전부 맞힘 |
+| 재시험 3문장 | 3개 모두 한 번에 통과 |
+| 동사 포함 | 9/10 — `The money in my wallet`에서 1회 누락 |
+
+기준(10개 중 8개)을 넘겨 **다음 날부터 7단어**로 올린다.
+
+**버스는 안에 타도 on이다**
+
+`in the bus`라고 썼다. 뜻으로는 맞지만 영어는 이렇게 쓰지 않는다.
+
+```
+on the bus / on the train / on the plane / on the subway
+in the car / in the taxi
+```
+
+갈라지는 기준은 **서서 돌아다닐 수 있는가**다. 버스·기차·비행기는 통로가 있어 `on`,
+승용차·택시는 앉아 있을 수밖에 없어 `in`을 쓴다. 외우는 쪽이지만 이유를 알면 덜 헷갈린다.
+
+**셀 수 없는 명사는 하나 취급**
+
+`water`, `money`, `coffee`는 복수형이 없다. 그래서 항상 **is**다.
+
+```
+The water is cold.    (O)      The waters are cold.   (X)
+The money is here.    (O)      The moneys are here.   (X)
+```
+
+**철자는 아직 고치지 않는다**
+
+`wather`(water), `pelple`(people), `shoese`(shoes) 세 개가 틀렸으나 넘어갔다.
+지금 훈련 목표는 문장을 **입으로 내는 것**이라 철자는 순서가 아니다.
+쓰기를 따로 할 때 다시 본다.
 
 ---

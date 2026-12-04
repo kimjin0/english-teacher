@@ -41,6 +41,16 @@
 | 22 | 그녀의 신발은 침대 아래 있다 | Her shoes are under the bed. | 2026-12-03 |
 | 23 | 그 돈은 내 지갑 안에 있다 | The money is in my wallet. | 2026-12-03 |
 | 24 | 그 남자는 사무실에 있다 | The man is at the office. | 2026-12-03 |
+| 25 | 나는 아침마다 커피를 마신다 | I drink coffee every morning. | 2026-12-04 |
+| 26 | 내 여동생은 매일 영어를 공부한다 | My sister studies English every day. | 2026-12-04 |
+| 27 | 그는 아침에 그 신문을 읽는다 | He reads the newspaper in the morning. | 2026-12-04 |
+| 28 | 그 학생들은 방과 후에 교실을 청소한다 | The students clean the classroom after school. | 2026-12-04 |
+| 29 | 우리 아버지는 큰 차를 운전하신다 | My father drives a big car. | 2026-12-04 |
+| 30 | 우리는 저녁에 텔레비전을 본다 | We watch television in the evening. | 2026-12-04 |
+| 31 | 그녀는 어머니께 편지를 쓴다 | She writes a letter to her mother. | 2026-12-04 |
+| 32 | 그 선생님은 학교에서 영어를 가르치신다 | The teacher teaches English at school. | 2026-12-04 |
+| 33 | 그들은 일요일마다 축구를 한다 | They play soccer every Sunday. | 2026-12-04 |
+| 34 | 우리 어머니는 주방에서 저녁을 요리하신다 | My mother cooks dinner in the kitchen. | 2026-12-04 |
 
 ---
 
@@ -349,5 +359,95 @@ The money is here.    (O)      The moneys are here.   (X)
 `wather`(water), `pelple`(people), `shoese`(shoes) 세 개가 틀렸으나 넘어갔다.
 지금 훈련 목표는 문장을 **입으로 내는 것**이라 철자는 순서가 아니다.
 쓰기를 따로 할 때 다시 본다.
+
+---
+
+### 25~34. 일반동사 첫날 (2주차 1일)
+
+be동사를 떠나 처음으로 "A가 B를 ~한다"를 만든 날. 길이를 7단어로 올렸다.
+
+```
+I drink coffee every morning.                   We watch television in the evening.
+My sister studies English every day.            She writes a letter to her mother.
+He reads the newspaper in the morning.          The teacher teaches English at school.
+The students clean the classroom after school.  They play soccer every Sunday.
+My father drives a big car.                     My mother cooks dinner in the kitchen.
+```
+
+**결과**
+
+| 항목 | 결과 |
+| --- | --- |
+| 어순 (동사 뒤 목적어) | **10/10** — 첫 시도부터 하나도 안 틀렸다 |
+| 관사 | 1차에 3회 틀림 → 2차 5/5 |
+| 목적어 vs 장소 전치사 | 3회 틀림 → 대조 연습 후 해결 |
+| 동사에 s 붙이기 | 따로 떼면 9/10, 문장 안에서는 샌다 |
+
+**한국어와 순서가 뒤집히는 자리**
+
+```
+한국어   나는   커피를   마신다
+                목적어    동사
+
+영어     I      drink    coffee
+                동사     목적어
+```
+
+이날 제일 어려울 거라 본 곳인데 첫 시도에 다 맞았다. 1주차에 사다리 1단계(주어+동사)를
+먼저 뱉는 훈련을 한 효과로 보인다.
+
+**관사 — 칸이 세 개다**
+
+1주차에 "a / the / my 중 하나는 꼭 온다"고만 알고 있다가 `I drink the coffee`가 나왔다.
+세 번째 선택지는 **아무것도 안 넣는 것**이다.
+
+| 넣는 것 | 언제 | 예 |
+| --- | --- | --- |
+| the | 어느 것인지 서로 아는 특정한 것 | the newspaper |
+| a | 셀 수 있는 것 하나, 안 정해짐 | a letter, a big car |
+| 없음 | 셀 수 없는 것 / 활동 이름 | coffee, English, soccer, school |
+
+```
+I drink coffee.           coffee는 셀 수 없다 → 그냥 둔다
+My father drives a car.   car는 셀 수 있다 → a가 꼭 필요하다
+```
+
+**목적어 앞에는 전치사가 없다**
+
+`clean in the classroom`이 세 번 나왔다. 설명으로는 안 고쳐졌고, 짝을 나란히 놓자 한 번에 됐다.
+
+```
+교실을 청소한다     →  clean the classroom        전치사 없음
+교실에서 가르친다   →  teach in the classroom     전치사 있음
+```
+
+한국어 조사로 가른다. `~을/를`이면 목적어, `~에서/~에`면 장소.
+
+**3인칭 단수 s — 기본은 그냥 s**
+
+규칙을 `es / ies / s` 세 줄로 한꺼번에 받았더니 `drivies` `writies` `teachies`가 나왔다.
+실제로는 대부분 그냥 s이고 예외는 두 가지, 둘 다 발음 때문이다.
+
+| 끝나는 모양 | 붙이는 것 | 예 |
+| --- | --- | --- |
+| s, sh, ch, x | es | teaches, watches, washes, fixes |
+| **자음** + y | ies | studies, tries, cries |
+| 그 밖에 전부 | s | drives, writes, cleans, cooks, reads |
+
+`play`는 y로 끝나지만 앞이 모음(a)이라 `plays`다. `plaies`가 아니다.
+
+**철자·대문자**
+
+- 언어 이름은 항상 대문자. `English` ← England에서 나온 말이라 나라 이름처럼 대문자다.
+- 요일·달 이름도 대문자. `Sunday`
+- `dinner`는 n이 두 개. `diner`는 길가 간이식당이라는 다른 단어다.
+
+**시간 표현**
+
+```
+in the morning / in the afternoon / in the evening / at night
+```
+
+`night`만 `at`을 쓴다. `this morning`은 "오늘 아침" 한 번이라 습관을 말할 때는 못 쓴다.
 
 ---

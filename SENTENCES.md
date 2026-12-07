@@ -51,6 +51,16 @@
 | 32 | 그 선생님은 학교에서 영어를 가르치신다 | The teacher teaches English at school. | 2026-12-04 |
 | 33 | 그들은 일요일마다 축구를 한다 | They play soccer every Sunday. | 2026-12-04 |
 | 34 | 우리 어머니는 주방에서 저녁을 요리하신다 | My mother cooks dinner in the kitchen. | 2026-12-04 |
+| 35 | 그 여자는 큰 차를 운전한다 | The woman drives a big car. | 2026-12-07 |
+| 36 | 그 선생님은 영어를 가르친다 | The teacher teaches English. | 2026-12-07 |
+| 37 | 그 소년은 그 신문을 읽는다 | The boy reads the newspaper. | 2026-12-07 |
+| 38 | 우리는 매일 축구를 한다 | We play soccer every day. | 2026-12-07 |
+| 39 | 그녀는 아침에 커피를 마신다 | She drinks coffee in the morning. | 2026-12-07 |
+| 40 | 그 학생들은 매일 영어를 공부한다 | The students study English every day. | 2026-12-07 |
+| 41 | 우리 아버지는 그 차를 청소하신다 | My father cleans the car. | 2026-12-07 |
+| 42 | 그들은 저녁에 텔레비전을 본다 | They watch television in the evening. | 2026-12-07 |
+| 43 | 내 여동생은 편지를 쓴다 | My sister writes a letter. | 2026-12-07 |
+| 44 | 그 아이들은 일요일마다 축구를 한다 | The children play soccer every Sunday. | 2026-12-07 |
 
 ---
 
@@ -449,5 +459,72 @@ in the morning / in the afternoon / in the evening / at night
 ```
 
 `night`만 `at`을 쓴다. `this morning`은 "오늘 아침" 한 번이라 습관을 말할 때는 못 쓴다.
+
+---
+
+### 35~44. 분해 재개 + `-s` 자동화 (2주차 2일)
+
+11월 30일 이후 처음으로 분해 패스를 넣은 날. 분해한 문장의 **뼈대를 그대로 조립 재료로** 썼다.
+
+**분해 — 3/3**
+
+`who`가 데려온 덩어리를 괄호로 묶어 지우는 연습. 세 문장 다 진짜 동사를 찾았다.
+
+```
+The woman (who works at the bank) drives a big car.
+The teacher (who lives next door) teaches English.
+The boy (who sits next to me) reads the newspaper.
+```
+
+`works` `lives` `sits`가 전부 가짜다. **who를 보면 괄호를 열고, 동사가 하나 더 나오면 그 앞에서 닫는다.**
+괄호 안을 지우면 뼈대가 남는다. 그 뼈대 셋이 아래 조립의 1~3번이다.
+
+**조립 — 결과**
+
+| 항목 | 결과 | 사흘 전(12/04) |
+| --- | --- | --- |
+| 3인칭 `-s` | **9/10** | 문장 안에서 전부 샘 |
+| 혼자 주어에 s 붙이기 | 6/6 | |
+| 여럿 주어에 s 안 붙이기 | 3/4 | |
+| 어순 | 10/10 | 10/10 |
+| 관사 | 9/10 | |
+
+**판단 순서가 중요하다**
+
+유일한 `-s` 오류가 `The students studies`였다. 방향이 반대인 실수다.
+
+```
+1. 주어가 혼자인가 여럿인가?   →  여럿
+2. 그러면 끝. 동사는 그대로.    →  study
+```
+
+`es` `ies` 같은 예외 규칙은 **s를 붙이기로 정한 다음에** 쓰는 것이다. 여럿이면 볼 필요도 없다.
+`study → studies`라는 예외가 머리에 남아 주어를 보기 전에 모양부터 떠오른 경우다.
+
+**the와 대명사는 같이 못 쓴다**
+
+`The she drinks`라고 썼다.
+
+```
+the woman  (O)   어느 여자인지 집어준다
+she        (O)   이미 특정한 사람이다
+the she    (X)   이미 집힌 걸 또 집을 수 없다
+```
+
+`I` `you` `he` `she` `it` `we` `they` 앞에는 아무것도 붙지 않는다.
+
+**대문자 — 목록 여섯 줄이 전부다**
+
+`english`가 네 번째로 틀려서 설명을 그만두고 목록으로 바꿨다. 바로 통했다.
+
+```
+문장 첫 글자 · 나라 이름 · 언어 이름 · 요일 · 달 이름 · 사람 이름
+```
+
+이 바깥은 전부 소문자다. `teacher` `student` `coffee` `soccer` `dinner` 전부 소문자.
+
+**철자**
+
+`sisyter`(sister), `enver`(every). 사흘 쉰 뒤라 흔들린 자리로 본다.
 
 ---

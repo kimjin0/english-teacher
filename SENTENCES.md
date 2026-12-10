@@ -75,6 +75,15 @@
 | 56 | 그 학생들은 피곤해 보인다 | The students look tired. | 2026-12-09 |
 | 57 | 그 커피는 좋은 맛이 난다 | The coffee tastes good. | 2026-12-09 |
 | 58 | 그 아이들은 행복해 보인다 | The children look happy. | 2026-12-09 |
+| 59 | 나는 오늘 아침에 피곤하다 | I am tired this morning. | 2026-12-10 |
+| 60 | 이 수프는 너무 짠 맛이 난다 | This soup tastes too salty. | 2026-12-10 |
+| 61 | 내 남동생은 요즘 바빠 보인다 | My brother looks busy these days. | 2026-12-10 |
+| 62 | 나는 지금 정말 배고프다 | I am really hungry now. | 2026-12-10 |
+| 63 | 그녀는 매일 아침 사과 하나를 먹는다 | She eats an apple every morning. | 2026-12-10 |
+| 64 | 네 계획은 좋게 들린다 | Your plan sounds good. | 2026-12-10 |
+| 65 | 우리 선생님은 오늘 화가 난 것 같다 | Our teacher seems angry today. | 2026-12-10 |
+| 66 | 내 친구는 새 자전거가 하나 있다 | My friend has a new bike. | 2026-12-10 |
+| 67 | 나는 이 노래가 좋다 | I like this song. | 2026-12-10 |
 
 ---
 
@@ -680,3 +689,43 @@ I am sick.     아프다 (상태 그 자체)
 ```
 
 ---
+
+### 59~67. 보어 반복 — 동사 자리 (2주차 5일)
+
+10문장을 했고, `The children look happy.`는 58번과 같아서 뺐다.
+
+| 항목 | 결과 |
+| --- | --- |
+| 동사 자리 채우기 | **10/10** — `I` 문장(59·62·67)도 전부 |
+| 틀린 4문장 다시 쓰기 | 구조 4/4 (철자 `apply`, `sound`의 `-s` 하나씩) |
+| `-s` 짝 대조 | **4/4** |
+| 말하기 3초 | 8/10 (62·67에서 막힘) → `I am`/`I like` 가르기 6/6 |
+
+**뼈대는 주어 + 동사, 두 덩어리**
+
+처음에는 뼈대 칸에 주어만 적었고, 틀린 문장이 모두 거기서 나왔다.
+
+```
+뼈대 My friend   →  have   (-s 빠짐)
+뼈대 The She     →  eat    (-s 빠짐)
+뼈대 Your        →  Your sounds good plan  (주어 덩어리가 쪼개짐)
+```
+
+동사까지 적게 하자 다시 쓴 4문장의 구조가 모두 맞았다.
+
+**사람이 아니어도 하나면 `-s`**
+
+```
+She eats.          그녀 (한 사람)
+Your plan sounds.  계획 (하나) → it과 같다
+```
+
+**"좋다"와 "배고프다"는 다르다**
+
+말하기에서 막힌 두 문장은 모두 `I`로 시작하고 한국어 형용사로 끝났다.
+
+```
+배고프다 · 피곤하다 · 아프다  →  I am ___
+좋다                       →  I like ___     (I am like 아님)
+```
+

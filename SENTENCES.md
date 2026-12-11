@@ -84,6 +84,16 @@
 | 65 | 우리 선생님은 오늘 화가 난 것 같다 | Our teacher seems angry today. | 2026-12-10 |
 | 66 | 내 친구는 새 자전거가 하나 있다 | My friend has a new bike. | 2026-12-10 |
 | 67 | 나는 이 노래가 좋다 | I like this song. | 2026-12-10 |
+| 68 | 이 방은 따뜻하게 느껴진다 | This room feels warm. | 2026-12-11 |
+| 69 | 나는 오늘 졸리다 | I am sleepy today. | 2026-12-11 |
+| 70 | 나는 그 영화가 좋다 | I like the movie. | 2026-12-11 |
+| 71 | 그 케이크는 달콤한 맛이 난다 | The cake tastes sweet. | 2026-12-11 |
+| 72 | 그 꽃들은 좋은 냄새가 난다 | The flowers smell good. | 2026-12-11 |
+| 73 | 이 가방은 무거워 보인다 | This bag looks heavy. | 2026-12-11 |
+| 74 | 내 남동생은 매일 바나나 하나를 먹는다 | My brother eats a banana every day. | 2026-12-11 |
+| 75 | 그 이야기는 재미있게 들린다 | The story sounds interesting. | 2026-12-11 |
+| 76 | 나는 지금 목마르다 | I am thirsty now. | 2026-12-11 |
+| 77 | 우리 엄마는 작은 개가 한 마리 있다 | My mother has a small dog. | 2026-12-11 |
 
 ---
 
@@ -727,5 +737,32 @@ Your plan sounds.  계획 (하나) → it과 같다
 ```
 배고프다 · 피곤하다 · 아프다  →  I am ___
 좋다                       →  I like ___     (I am like 아님)
+```
+
+### 68~77. 보어 반복 — 사물 주어 `-s` (2주차 6일)
+
+| 항목 | 결과 |
+| --- | --- |
+| 뼈대에 주어 + 동사 같이 적기 | **10/10** (전날 1/10) |
+| `I am` / `I like` 가르기 | **3/3** |
+| 사물 주어 `-s` | 3/4 (`This room feel`) |
+| 문법 기준 한 번에 맞음 | **8/10** → 다음부터 8단어 |
+| `a`/`an` 짝 대조 | 4/4 |
+| 말하기 3초 | **10/10** |
+
+**`an`은 첫 소리로 정한다**
+
+전날 배운 `an apple`을 `an banana`로 넓혀 썼다. 철자가 아니라 **첫 소리**가 아·에·이·오·우일 때만 `an`이다.
+
+```
+an apple   [애]플   → an
+a banana   [바]나나  → a
+```
+
+**비슷한 형용사**
+
+```
+The story sounds funny.        웃기게 들린다
+The story sounds interesting.  재미있게(흥미롭게) 들린다
 ```
 

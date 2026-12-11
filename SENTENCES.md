@@ -94,6 +94,16 @@
 | 75 | 그 이야기는 재미있게 들린다 | The story sounds interesting. | 2026-12-11 |
 | 76 | 나는 지금 목마르다 | I am thirsty now. | 2026-12-11 |
 | 77 | 우리 엄마는 작은 개가 한 마리 있다 | My mother has a small dog. | 2026-12-11 |
+| 78 | 그 수프는 오늘 정말 좋은 맛이 난다 | The soup tastes really good today. | 2026-12-11 |
+| 79 | 그 남자는 오늘 아침에 아주 피곤해 보인다 | The man looks very tired this morning. | 2026-12-11 |
+| 80 | 나는 오늘 오후에 아주 졸리다 | I am very sleepy this afternoon. | 2026-12-11 |
+| 81 | 내 여동생은 매일 아침 오렌지 하나를 먹는다 | My sister eats an orange every morning. | 2026-12-11 |
+| 82 | 그 새 식당은 아주 비싸 보인다 | The new restaurant looks very expensive. | 2026-12-11 |
+| 83 | 우리 아버지는 매일 아침 신문 한 부를 읽는다 | My father reads a newspaper every morning. | 2026-12-11 |
+| 84 | 그 꽃들은 오늘 아침에 아주 좋은 냄새가 난다 | The flowers smell very good this morning. | 2026-12-11 |
+| 85 | 네 목소리는 오늘 조금 이상하게 들린다 | Your voice sounds a little strange today. | 2026-12-11 |
+| 86 | 나는 오늘 밤 정말 피곤하다 | I feel really tired tonight. | 2026-12-11 |
+| 87 | 우리 선생님은 크고 빨간 차가 한 대 있다 | Our teacher has a big red car. | 2026-12-11 |
 
 ---
 
@@ -764,5 +774,47 @@ a banana   [바]나나  → a
 ```
 The story sounds funny.        웃기게 들린다
 The story sounds interesting.  재미있게(흥미롭게) 들린다
+```
+
+### 78~87. 보어 + 분해 재료 — 3장 통과 (3장 4회차)
+
+분해 2문항(관계대명사절) **2/2** 후 그 뼈대로 조립을 시작했다.
+이 회차부터 조립 문장을 **한 문장씩** 내고 바로 채점했다.
+
+```
+The soup (that my mother makes) tastes very good.        → The soup tastes
+The man (who lives next to us) looks very tired today.   → The man looks
+```
+
+| 항목 | 결과 |
+| --- | --- |
+| 조립 문법 | **8/10** |
+| 말하기 3초 | **10/10** |
+| 3장 통과 기준 | 3회차·4회차 **두 번 연속 통과 → 3장 끝** |
+
+**동사는 하나뿐 — 조립에서도**
+
+분해 문장이 머리에 남아 `This soup that really tastes is good`이 나왔다. `tastes`와 `is`가 둘 다 들어갔다.
+"맛이 난다"가 이미 `tastes`다. 다시 쓰자 바로 하나만 남았다.
+
+**`this ~` = 오늘 ~에**
+
+```
+this morning / this afternoon / this evening / tonight
+```
+
+`this morning`에 이미 "오늘"이 들어 있어서 `today`를 또 붙이지 않는다.
+
+**`a little`은 `very` 자리**
+
+```
+sounds very      strange
+sounds a little  strange
+```
+
+**형용사 두 개는 `and` 없이**
+
+```
+a big red car    크고 빨간 차
 ```
 

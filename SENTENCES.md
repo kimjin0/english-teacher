@@ -104,6 +104,16 @@
 | 85 | 네 목소리는 오늘 조금 이상하게 들린다 | Your voice sounds a little strange today. | 2026-12-11 |
 | 86 | 나는 오늘 밤 정말 피곤하다 | I feel really tired tonight. | 2026-12-11 |
 | 87 | 우리 선생님은 크고 빨간 차가 한 대 있다 | Our teacher has a big red car. | 2026-12-11 |
+| 88 | 나는 어제 내 방을 청소했다 | I cleaned my room yesterday. | 2026-12-14 |
+| 89 | 내 여동생은 내일 그 책을 읽을 것이다 | My sister will read the book tomorrow. | 2026-12-14 |
+| 90 | 그는 매일 아침 커피를 마신다 | He drinks coffee every morning. | 2026-12-14 |
+| 91 | 우리는 어제 축구를 했다 | We played soccer yesterday. | 2026-12-14 |
+| 92 | 우리 엄마는 내일 저녁을 요리할 것이다 | My mother will cook dinner tomorrow. | 2026-12-14 |
+| 93 | 그 아이들은 어제 행복해 보였다 | The children looked happy yesterday. | 2026-12-14 |
+| 94 | 나는 어제 아주 피곤했다 | I was very tired yesterday. | 2026-12-14 |
+| 95 | 그녀는 내일 그 편지를 쓸 것이다 | She will write the letter tomorrow. | 2026-12-14 |
+| 96 | 우리 아버지는 매일 그 차를 운전하신다 | My father drives the car every day. | 2026-12-14 |
+| 97 | 그 학생들은 어제 교실을 청소했다 | The students cleaned the classroom yesterday. | 2026-12-14 |
 
 ---
 
@@ -817,4 +827,45 @@ sounds a little  strange
 ```
 a big red car    크고 빨간 차
 ```
+
+### 88~97. 시제 3개 시작 (4장 1회차)
+
+| 항목 | 결과 |
+| --- | --- |
+| 조립 문법 (처음 답) | **5/10** — 1~3번 연속 ❌, 짝 연습 뒤 4~8번 연속 ✅ |
+| 시제 짝 대조 | 시제 고르기 **6/6**, `watches` -es 1회 |
+| 말하기 3초 | **10/10** |
+
+**때 말이 동사 모양을 정한다**
+
+```
+매일   every day   →  현재   He cleans the room.
+어제   yesterday   →  과거   He cleaned the room.        동사 + ed
+내일   tomorrow    →  미래   He will clean the room.     will + 동사 그대로
+```
+
+한국어 끝말도 같은 신호다. 마셨**다** / 마신**다** / 마실 **것이다**.
+
+**걸린 곳**
+
+```
+I will cleaned      will과 -ed를 같이 씀      → I cleaned
+will reads          will 뒤에 -s             → will read
+He will drink       "매일"인데 will          → He drinks
+My father drived    "매일"인데 과거           → My father drives
+```
+
+`will`을 배우자마자 현재 자리에도 넣었다. 새 규칙의 과잉일반화다. 같은 동사를 때 말만 바꿔 세 번 쓰는 짝 대조로 잡혔다.
+
+**`-s`는 현재형에만**
+
+```
+어제   She watched TV.        -s 없음
+매일   She watches TV.        -s 있음
+내일   She will watch TV.     -s 없음
+```
+
+**미래의 뼈대는 세 단어**
+
+`My mother will cook`. `will`이 시제를 담는 앞쪽 동사라서 뼈대에 넣는다.
 

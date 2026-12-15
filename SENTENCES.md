@@ -114,6 +114,16 @@
 | 95 | 그녀는 내일 그 편지를 쓸 것이다 | She will write the letter tomorrow. | 2026-12-14 |
 | 96 | 우리 아버지는 매일 그 차를 운전하신다 | My father drives the car every day. | 2026-12-14 |
 | 97 | 그 학생들은 어제 교실을 청소했다 | The students cleaned the classroom yesterday. | 2026-12-14 |
+| 98 | 그 소녀는 어제 사과 하나를 먹었다 | The girl ate an apple yesterday. | 2026-12-15 |
+| 99 | 그 버스는 어제 늦었다 | The bus was late yesterday. | 2026-12-15 |
+| 100 | 나는 매일 아침 사과 하나를 먹는다 | I eat an apple every morning. | 2026-12-15 |
+| 101 | 우리 아버지는 어제 그 차를 운전하셨다 | My father drove the car yesterday. | 2026-12-15 |
+| 102 | 그녀는 내일 공항에 갈 것이다 | She will go to the airport tomorrow. | 2026-12-15 |
+| 103 | 우리는 어제 공원에 갔다 | We went to the park yesterday. | 2026-12-15 |
+| 104 | 그는 매일 학교에 간다 | He goes to school every day. | 2026-12-15 |
+| 105 | 그 아이들은 어제 피곤했다 | The children were tired yesterday. | 2026-12-15 |
+| 106 | 내 여동생은 내일 그 영화를 볼 것이다 | My sister will watch the movie tomorrow. | 2026-12-15 |
+| 107 | 그 남자는 어제 내 옆에 앉았다 | The man sat next to me yesterday. | 2026-12-15 |
 
 ---
 
@@ -868,4 +878,41 @@ My father drived    "매일"인데 과거           → My father drives
 **미래의 뼈대는 세 단어**
 
 `My mother will cook`. `will`이 시제를 담는 앞쪽 동사라서 뼈대에 넣는다.
+
+### 98~107. 모양이 바뀌는 과거 (4장 2회차)
+
+분해 2문항 **2/2**. 처음에 답 쓰는 법을 몰라 막혔고, 세 단계(① who/that에서 연다 ② 다음 동사 앞에서 닫는다 ③ 밖에 남은 게 뼈대)로 같이 풀자 B는 혼자 풀었다.
+
+```
+The girl (who sat next to me) ate an apple.            → The girl ate
+The bus (that goes to the airport) was late yesterday. → The bus was
+```
+
+괄호 안 `goes`는 현재, 진짜 동사 `was`는 과거다. 문장의 시제는 **진짜 동사**가 정한다.
+
+| 항목 | 결과 |
+| --- | --- |
+| 조립 문법 | **8/10** (전 회차 5/10) |
+| 말하기 3초 | **9/10** (`goes`에서 막힘) |
+| `go`/`goes` 짝 대조 | 6/6 |
+| 4장 통과 기준 | **1번 통과** |
+
+**-ed가 붙지 않는 과거 — 처음 보고 전부 한 번에 썼다**
+
+```
+eat → ate    go → went    drive → drove    sit → sat
+am/is → was    are → were
+```
+
+**걸린 곳**
+
+```
+He go at home everyday.            → He goes to school every day.
+The man who next to me sat …       → The man sat next to me yesterday.
+```
+
+- o로 끝나는 동사는 `-es`: `goes`, `does`
+- 가면 `to`, 있으면 `at`. `go to school`은 관사 없이
+- 분해 문장의 `who`가 조립에 섞인 것이 두 번째(3장 4회차 `that`). 꾸미는 말이 없으면 `who`/`that`도 없다
+- 순서는 주어 → 동사 → 장소 → 때
 

@@ -134,6 +134,16 @@
 | 115 | 그 소년은 내일 그 편지를 읽을 것이다 | The boy will read the letter tomorrow. | 2026-12-16 |
 | 116 | 우리 선생님은 매일 커피를 마신다 | Our teacher drinks coffee every day. | 2026-12-16 |
 | 117 | 그 아이들은 매일 공원에서 축구를 한다 | The children play soccer in the park every day. | 2026-12-16 |
+| 118 | 그 여자는 매일 커피를 마신다 | The woman drinks coffee every day. | 2026-12-17 |
+| 119 | 그 소년들은 매일 학교에서 축구를 한다 | The boys play soccer at school every day. | 2026-12-17 |
+| 120 | 우리 아버지는 매일 아침 버스를 타신다 | My father takes the bus every morning. | 2026-12-17 |
+| 121 | 나는 어제 친구와 그 영화를 봤다 | I watched the movie with my friend yesterday. | 2026-12-17 |
+| 122 | 그녀는 매일 저녁 책 한 권을 읽는다 | She reads a book every evening. | 2026-12-17 |
+| 123 | 내 여동생은 매일 학교에서 영어를 공부한다 | My sister studies English at school every day. | 2026-12-17 |
+| 124 | 우리는 내일 기차를 탈 것이다 | We will take the train tomorrow. | 2026-12-17 |
+| 125 | 그 학생은 매일 수학을 공부한다 | The student studies math every day. | 2026-12-17 |
+| 126 | 그 버스는 매일 공항에 간다 | The bus goes to the airport every day. | 2026-12-17 |
+| 127 | 그 식당은 매일 아주 바쁘다 | The restaurant is very busy every day. | 2026-12-17 |
 
 ---
 
@@ -958,3 +968,33 @@ drinks the coffee           관사       → drinks coffee
 도서관에서 공부한다   at the library      그 장소에서 한다
 도서관에서 빌렸다     from the library    거기서 가져왔다
 ```
+
+### 118~127. "매일" 문장 집중 (4장 4회차)
+
+분해 **2/2**. 세 단계를 먼저 보여주고 한 문장씩 냈더니 막힘이 없었다.
+
+```
+The woman (who lives next door) drinks coffee every day.    → The woman drinks
+The boys (who live near the park) play soccer every day.    → The boys play
+```
+
+| 항목 | 결과 |
+| --- | --- |
+| 조립 문법 (처음 답) | **9/10** — 1~9번 연속 ✅ |
+| "매일" 문장 | **7/8** (전 회차 1/5) |
+| 말하기 3초 | **10/10** |
+
+**걸린 곳은 하나**
+
+```
+The restaurant are very busy.   → The restaurant is very busy.
+```
+
+be동사도 확인 방법이 같다. 하나이면 **-s로 끝나는 쪽**이다.
+
+```
+하나    is      goes    drinks
+여럿    are     go      drink
+```
+
+**철자** — `studys` → `studies`, `everday` → `every day`. 8번에서 둘 다 바로 썼다.

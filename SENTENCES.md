@@ -124,6 +124,16 @@
 | 105 | 그 아이들은 어제 피곤했다 | The children were tired yesterday. | 2026-12-15 |
 | 106 | 내 여동생은 내일 그 영화를 볼 것이다 | My sister will watch the movie tomorrow. | 2026-12-15 |
 | 107 | 그 남자는 어제 내 옆에 앉았다 | The man sat next to me yesterday. | 2026-12-15 |
+| 108 | 우리 엄마는 매일 시장에 가신다 | My mother goes to the market every day. | 2026-12-16 |
+| 109 | 나는 어제 새 가방을 하나 샀다 | I bought a new bag yesterday. | 2026-12-16 |
+| 110 | 내 남동생은 매일 저녁 텔레비전을 본다 | My brother watches TV every evening. | 2026-12-16 |
+| 111 | 우리는 내일 그 박물관에 갈 것이다 | We will go to the museum tomorrow. | 2026-12-16 |
+| 112 | 그 커피는 어제 좋은 냄새가 났다 | The coffee smelled good yesterday. | 2026-12-16 |
+| 113 | 내 친구들은 어제 아주 바빴다 | My friends were very busy yesterday. | 2026-12-16 |
+| 114 | 그녀는 매일 도서관에서 영어를 공부한다 | She studies English at the library every day. | 2026-12-16 |
+| 115 | 그 소년은 내일 그 편지를 읽을 것이다 | The boy will read the letter tomorrow. | 2026-12-16 |
+| 116 | 우리 선생님은 매일 커피를 마신다 | Our teacher drinks coffee every day. | 2026-12-16 |
+| 117 | 그 아이들은 매일 공원에서 축구를 한다 | The children play soccer in the park every day. | 2026-12-16 |
 
 ---
 
@@ -916,3 +926,35 @@ The man who next to me sat …       → The man sat next to me yesterday.
 - 분해 문장의 `who`가 조립에 섞인 것이 두 번째(3장 4회차 `that`). 꾸미는 말이 없으면 `who`/`that`도 없다
 - 순서는 주어 → 동사 → 장소 → 때
 
+### 108~117. 과거·미래는 되고 현재가 약하다 (4장 3회차)
+
+| 항목 | 결과 |
+| --- | --- |
+| 조립 문법 (처음 답) | **6/10** |
+| 과거 / 미래 / 현재 | **3/3** / **2/2** / **1/5** |
+| 말하기 3초 | **10/10** |
+
+틀린 네 문장이 모두 "매일" 문장이다. 다만 원인은 서로 다르다.
+
+```
+My mother went …            시제       → goes
+My brother watch TV         -es        → watches
+She studyes from the …      목적어·전치사  → studies English at the library
+drinks the coffee           관사       → drinks coffee
+```
+
+**현재형은 확인이 두 단계다**
+
+```
+① 매일 → 현재형
+② 주어가 하나인가? → -s
+```
+
+이 두 단계를 먼저 보여준 9·10번은 동사를 한 번에 맞혔다.
+
+**"에서"는 두 가지다**
+
+```
+도서관에서 공부한다   at the library      그 장소에서 한다
+도서관에서 빌렸다     from the library    거기서 가져왔다
+```

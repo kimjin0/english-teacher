@@ -144,6 +144,16 @@
 | 125 | 그 학생은 매일 수학을 공부한다 | The student studies math every day. | 2026-12-17 |
 | 126 | 그 버스는 매일 공항에 간다 | The bus goes to the airport every day. | 2026-12-17 |
 | 127 | 그 식당은 매일 아주 바쁘다 | The restaurant is very busy every day. | 2026-12-17 |
+| 128 | 그 학생들은 지금 교실에 있다 | The students are in the classroom now. | 2026-12-18 |
+| 129 | 나는 어제 그 공원에 갔다 | I went to the park yesterday. | 2026-12-18 |
+| 130 | 내 남동생은 내일 그 책을 살 것이다 | My brother will buy the book tomorrow. | 2026-12-18 |
+| 131 | 그 커피는 매일 아침 아주 뜨겁다 | The coffee is very hot every morning. | 2026-12-18 |
+| 132 | 우리 엄마는 매일 저녁 식사를 요리하신다 | My mother cooks dinner every day. | 2026-12-18 |
+| 133 | 그 아이들은 어제 아주 행복했다 | The children were very happy yesterday. | 2026-12-18 |
+| 134 | 그녀는 내일 기차를 탈 것이다 | She will take the train tomorrow. | 2026-12-18 |
+| 135 | 그 남자는 어제 새 차를 한 대 샀다 | The man bought a new car yesterday. | 2026-12-18 |
+| 136 | 우리 부모님은 매일 바쁘시다 | My parents are busy every day. | 2026-12-18 |
+| 137 | 그는 매일 저녁 영어를 공부한다 | He studies English every evening. | 2026-12-18 |
 
 ---
 
@@ -998,3 +1008,37 @@ be동사도 확인 방법이 같다. 하나이면 **-s로 끝나는 쪽**이다.
 ```
 
 **철자** — `studys` → `studies`, `everday` → `every day`. 8번에서 둘 다 바로 썼다.
+
+### 128~137. 세 시제 섞기 — 뼈대를 건너뛴 곳 (4장 5회차)
+
+| 항목 | 결과 |
+| --- | --- |
+| 조립 문법 (처음 답) | **5/10** |
+| 시제를 잘못 고른 문장 | **0** |
+| 말하기 3초 | **10/10** |
+
+시제 선택은 10문장 모두 맞았다. 틀린 다섯 문장은 두 종류다.
+
+```
+뼈대를 건너뜀    My brother will bought …    뼈대에 동사가 없었다
+                The coffee very hot …       뼈대에 형용사가 들어갔다
+관사·전치사       at classroom → in the classroom
+                take train   → take the train
+기타             My mother cook every dinner (문제 한국어가 모호했다)
+```
+
+뼈대에 동사까지 적은 문장은 모두 맞았다.
+
+**`will` 뒤는 과거 모양도 안 된다**
+
+```
+어제   bought
+내일   will buy      (will bought 아님)
+```
+
+**형용사 문장의 뼈대는 be동사에서 멈춘다**
+
+```
+뼈대  The coffee is
+전체  The coffee is very hot every morning.
+```

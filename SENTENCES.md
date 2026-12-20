@@ -154,6 +154,16 @@
 | 135 | 그 남자는 어제 새 차를 한 대 샀다 | The man bought a new car yesterday. | 2026-12-18 |
 | 136 | 우리 부모님은 매일 바쁘시다 | My parents are busy every day. | 2026-12-18 |
 | 137 | 그는 매일 저녁 영어를 공부한다 | He studies English every evening. | 2026-12-18 |
+| 138 | 그 남자는 어제 새 차를 샀다 | The man bought a new car yesterday. | 2026-12-20 |
+| 139 | 그 여자아이는 다음 달에 일본을 방문할 것이다 | The girl will visit Japan next month. | 2026-12-20 |
+| 140 | 내 여동생은 매일 아침 공원에서 달린다 | My sister runs in the park every morning. | 2026-12-20 |
+| 141 | 그 식당은 어제 아주 바빴다 | The restaurant was very busy yesterday. | 2026-12-20 |
+| 142 | 그 학생들은 지금 교실에 있다 | The students are in the classroom now. | 2026-12-20 |
+| 143 | 내 친구는 지난주에 서울에 갔다 | My friend went to Seoul last week. | 2026-12-20 |
+| 144 | 나는 내일 부산에 갈 것이다 | I will go to Busan tomorrow. | 2026-12-20 |
+| 145 | 내 남동생은 매일 밤 TV를 본다 | My brother watches TV every night. | 2026-12-20 |
+| 146 | 그 여자는 어제 가게에서 가방을 샀다 | The woman bought a bag at the shop yesterday. | 2026-12-20 |
+| 147 | 우리는 다음 주에 그 영화를 볼 것이다 | We will watch the movie next week. | 2026-12-20 |
 
 ---
 
@@ -1042,3 +1052,47 @@ be동사도 확인 방법이 같다. 하나이면 **-s로 끝나는 쪽**이다.
 뼈대  The coffee is
 전체  The coffee is very hot every morning.
 ```
+
+### 138~147. 뼈대부터 적기 (4장 6회차)
+
+분해 **1.5/2**. 괄호와 시제는 2/2, 뼈대에서 `will`을 한 번 빠뜨렸다.
+
+```
+The man (who works at the bank) bought a new car yesterday.       → The man bought
+The girl (who sits next to me) will visit Japan next month.       → The girl will visit
+```
+
+두 단어짜리 동사는 둘 다 뼈대에 적는다. `visit`만 적으면 언제 일인지가 사라진다.
+
+| 항목 | 결과 |
+| --- | --- |
+| 조립 문법 (처음 답) | **9/10** — 1~5번 연속 ✅ |
+| 뼈대에 동사 적기 | **10/10** (전 회차에서 동사 누락 2회) |
+| 시제 선택 | **10/10** |
+| 말하기 3초 | **10/10** |
+
+뼈대를 먼저 적게 했더니 `will bought`·`The coffee very hot`이 다시 나오지 않았다.
+`watch` → `watches`도 세 번째 만에 뼈대에서 바로 나왔다.
+
+**걸린 곳은 하나 — 이름 앞 `the`**
+
+```
+My friend went to the Seoul.   → My friend went to Seoul.
+```
+
+```
+the park      공원은 많다 → "그" 공원        the 씀
+Seoul         하나뿐인 이름                  the 안 씀
+```
+
+바로 다음 문장 `I will go to Busan`에서는 맞게 썼다.
+
+**점수에 넣지 않은 것**
+
+- 대문자: `japan` → `Japan`
+- 철자: `resturant` → `restaurant` · `frined` → `friend` · `tomorow` → `tomorrow` · `wach` → `watch`
+- 띄어쓰기: `everynight` → `every night`
+- 문제에 없는 `new`를 넣음 (앞 문장의 `a new car`가 남음)
+- "다음 주"를 `next month`로 씀 → `next week`
+- `in the shop`도 맞지만 "가게에서 샀다"는 `at the shop`이 흔하다
+

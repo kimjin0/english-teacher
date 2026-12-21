@@ -174,6 +174,16 @@
 | 155 | 그녀는 다음 주에 새 차를 살 것이다 | She will buy a new car next week. | 2026-12-21 |
 | 156 | 우리 선생님은 지금 교무실에 계신다 | My teacher is in the office now. | 2026-12-21 |
 | 157 | 우리는 지난 토요일에 그 박물관에 갔다 | We went to the museum last Saturday. | 2026-12-21 |
+| 158 | 그 커피는 오늘 아주 진하다 | The coffee is very strong today. | 2026-12-22 |
+| 159 | 그 아이들은 어제 공원에 갔다 | The children went to the park yesterday. | 2026-12-22 |
+| 160 | 우리 아버지는 매일 아침 커피를 만드신다 | My father makes coffee every morning. | 2026-12-22 |
+| 161 | 나는 내일 그 책을 살 것이다 | I will buy the book tomorrow. | 2026-12-22 |
+| 162 | 그 방은 지금 아주 춥다 | The room is very cold now. | 2026-12-22 |
+| 163 | 내 친구들은 어제 아주 피곤했다 | My friends were very tired yesterday. | 2026-12-22 |
+| 164 | 그녀는 매일 버스를 탄다 | She takes the bus every day. | 2026-12-22 |
+| 165 | 우리는 내일 그 영화를 볼 것이다 | We will watch the movie tomorrow. | 2026-12-22 |
+| 166 | 그 학생들은 지금 도서관에 있다 | The students are in the library now. | 2026-12-22 |
+| 167 | 그는 어제 아주 피곤해 보였다 | He looked very tired yesterday. | 2026-12-22 |
 
 ---
 
@@ -1150,3 +1160,35 @@ The students take bus …    굳은 덩어리            → take the bus
 - 마침표 빠짐
 - `very fun`도 맞다. 영화에는 `very interesting` · `really good`도 흔하다
 
+### 158~167. 뼈대에 동사 10/10 (4장 8회차)
+
+분해 **2/2**. 이번에는 형용사 문장(`The coffee … is very strong`)을 넣어 뼈대가 be동사에서 멈추는 것을 분해로 먼저 보였다.
+
+```
+The coffee (that my father makes) is very strong.            → The coffee is
+The children (who live next door) went to the park yesterday. → The children went
+```
+
+| 항목 | 결과 |
+| --- | --- |
+| 조립 문법 (처음 답) | **8/10** |
+| 뼈대에 동사 | **10/10** |
+| `will` 짝 대조 | `will` 뒤 3/3, 어제 칸 1/3 → 다시 2/2 |
+| 말하기 3초 | **10/10** |
+
+**`will bought` — 같은 자리 세 번째**
+
+`bought`가 "사다"로 저장돼 있었다. 동사마다 세 모양을 칸으로 나눠 보자 갈렸다.
+
+| 사전 모양 (will 뒤) | 매일 + 하나 | 어제 |
+| --- | --- | --- |
+| buy | buys | bought |
+| go | goes | went |
+| eat | eats | ate |
+
+`will` 쪽을 고치는 동안 "어제" 칸에 현재형(`goes`, `eats`)이 나왔다. 한쪽을 잡으면 반대쪽이 흔들리는 과잉일반화라서 표 하나로 세 칸을 함께 보여 줬다.
+
+**걸린 곳**
+
+- `makes the coffee` — "그"가 없는 커피에 `the` (4장 3회차 `drinks the coffee`와 같은 자리)
+- 철자 `tried` → `tired` 세 번째. 마지막 문장에서 바로 썼다

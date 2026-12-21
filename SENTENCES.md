@@ -164,6 +164,16 @@
 | 145 | 내 남동생은 매일 밤 TV를 본다 | My brother watches TV every night. | 2026-12-20 |
 | 146 | 그 여자는 어제 가게에서 가방을 샀다 | The woman bought a bag at the shop yesterday. | 2026-12-20 |
 | 147 | 우리는 다음 주에 그 영화를 볼 것이다 | We will watch the movie next week. | 2026-12-20 |
+| 148 | 우리 아버지는 매일 아침 신문을 읽으신다 | My father reads a newspaper every morning. | 2026-12-21 |
+| 149 | 그 아이들은 어제 집에 있었다 | The children were at home yesterday. | 2026-12-21 |
+| 150 | 내 여동생은 내년에 캐나다에 갈 것이다 | My sister will go to Canada next year. | 2026-12-21 |
+| 151 | 그는 지난주에 그 편지를 썼다 | He wrote the letter last week. | 2026-12-21 |
+| 152 | 그는 내일 그 방을 청소할 것이다 | He will clean the room tomorrow. | 2026-12-21 |
+| 153 | 그 영화는 아주 재미있었다 | The movie was very fun. | 2026-12-21 |
+| 154 | 그 학생들은 매일 아침 버스를 탄다 | The students take the bus every morning. | 2026-12-21 |
+| 155 | 그녀는 다음 주에 새 차를 살 것이다 | She will buy a new car next week. | 2026-12-21 |
+| 156 | 우리 선생님은 지금 교무실에 계신다 | My teacher is in the office now. | 2026-12-21 |
+| 157 | 우리는 지난 토요일에 그 박물관에 갔다 | We went to the museum last Saturday. | 2026-12-21 |
 
 ---
 
@@ -1095,4 +1105,48 @@ Seoul         하나뿐인 이름                  the 안 씀
 - 문제에 없는 `new`를 넣음 (앞 문장의 `a new car`가 남음)
 - "다음 주"를 `next month`로 씀 → `next week`
 - `in the shop`도 맞지만 "가게에서 샀다"는 `at the shop`이 흔하다
+
+### 148~157. 시제는 다 맞고 다른 데서 샜다 (4장 7회차)
+
+분해 쉬는 회차.
+
+| 항목 | 결과 |
+| --- | --- |
+| 조립 문법 (처음 답) | **6/10** |
+| 뼈대에 동사 적기 | **10/10** |
+| 시제 선택 | **10/10** |
+| `-s` / `will` 짝 대조 | **4/4** |
+| 말하기 3초 | **10/10** |
+
+틀린 네 문장은 원인이 모두 다르다. 시제를 고르는 데서 틀린 문장은 없다.
+
+```
+My sister will goes …      will 뒤 원래 모양      → will go
+He writed the letter …     불규칙 과거            → wrote
+He will clean in the room  목적어 앞 in           → clean the room
+The students take bus …    굳은 덩어리            → take the bus
+```
+
+**`-s`와 `will`은 한 문장에 같이 오지 않는다** — 시제를 담는 자리는 하나다.
+`will` 뒤 모양이 바뀐 게 세 번째(`will reads`·`will bought`·`will goes`)라 짝 대조로 바꿨고, 8번 `will buy`에서 바로 맞았다.
+
+```
+매일   He drinks          She goes
+내일   He will drink      She will go
+```
+
+**"을/를"이면 바로 붙인다**
+
+```
+방을 청소한다     clean the room
+방에서 공부한다    study in the room
+```
+
+**점수에 넣지 않은 것**
+
+- 철자: `ever morning` → `every morning` · `sisyter` → `sister`
+- `next years` → `next year`
+- 요일 대문자: `saturday` → `Saturday`
+- 마침표 빠짐
+- `very fun`도 맞다. 영화에는 `very interesting` · `really good`도 흔하다
 

@@ -184,6 +184,16 @@
 | 165 | 우리는 내일 그 영화를 볼 것이다 | We will watch the movie tomorrow. | 2026-12-22 |
 | 166 | 그 학생들은 지금 도서관에 있다 | The students are in the library now. | 2026-12-22 |
 | 167 | 그는 어제 아주 피곤해 보였다 | He looked very tired yesterday. | 2026-12-22 |
+| 168 | 내 남동생은 매일 아침 버스를 탄다 | My brother takes the bus every morning. | 2026-12-23 |
+| 169 | 그녀는 어제 할머니께 편지를 썼다 | She wrote a letter to her grandmother yesterday. | 2026-12-23 |
+| 170 | 우리는 내일 그 방을 청소할 것이다 | We will clean the room tomorrow. | 2026-12-23 |
+| 171 | 내 아버지는 어제 새 신발을 샀다 | My father bought new shoes yesterday. | 2026-12-23 |
+| 172 | 그 아이들은 매일 저녁 우유를 마신다 | The children drink milk every evening. | 2026-12-23 |
+| 173 | 나는 다음 주 토요일에 부산에 갈 것이다 | I will go to Busan next Saturday. | 2026-12-23 |
+| 174 | 그 학생들은 어제 점심으로 피자를 먹었다 | The students ate pizza for lunch yesterday. | 2026-12-23 |
+| 175 | 그녀는 오늘 아침 아주 피곤했다 | She was very tired this morning. | 2026-12-23 |
+| 176 | 내 여동생은 매일 밤 영어를 공부한다 | My sister studies English every night. | 2026-12-23 |
+| 177 | 그는 내일 기차로 서울에 갈 것이다 | He will go to Seoul by train tomorrow. | 2026-12-23 |
 
 ---
 
@@ -1192,3 +1202,46 @@ The children (who live next door) went to the park yesterday. → The children w
 
 - `makes the coffee` — "그"가 없는 커피에 `the` (4장 3회차 `drinks the coffee`와 같은 자리)
 - 철자 `tried` → `tired` 세 번째. 마지막 문장에서 바로 썼다
+
+### 168~177. 뒤에서 무너짐 (4장 9회차)
+
+분해 쉬는 회차.
+
+| 항목 | 결과 |
+| --- | --- |
+| 조립 문법 (처음 답) | **5/10** (1~7번 6/7, 8~10번 0/3) |
+| 뼈대에 동사 | **10/10** |
+| `-s` / `will` 짝 대조 | **4/4** |
+| 말하기 3초 | **10/10** |
+
+지난 회차들에서 걸린 자리는 이번에 다 맞았다: `take the bus` · `clean the room` · `Busan`(이름 앞 `the` 없음) · `Saturday` · `tired` · `wrote` · `bought` · `ate`.
+
+**교정 직후 반대쪽으로 넘어감**
+
+```
+2번  wrote letter        → a letter      ("그" 없고 하나면 a)
+4번  a new shoe          → new shoes     (a를 배운 직후, 여럿에도 a)
+9번  studied (매일 밤)    → studies       (과거 문장 둘 뒤)
+10번 will goes           → will go       (-s를 배운 직후, will 뒤에 -s)
+```
+
+`will` 뒤 변형은 다섯 번째(`reads`·`bought`·`goes`·`bought`·`goes`)라 설명 없이 빈칸 짝 대조로 했다.
+
+```
+매일 + 하나   He goes        She studies
+will 뒤       He will go     She will buy
+```
+
+**be동사 과거**
+
+```
+지금   She is tired.      They are tired.
+어제   She was tired.     They were tired.
+```
+
+**점수에 넣지 않은 것**
+
+- `her grandmother` — 문제에 "그녀의"가 없었다
+- `a pizza`도 맞다(한 판). 점심 메뉴로는 `ate pizza`가 더 흔하다
+- 철자 `shone` → `shoe`
+- 10번에서 서울을 `Busan`으로 · "기차로" = `by train`

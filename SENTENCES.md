@@ -194,6 +194,16 @@
 | 175 | 그녀는 오늘 아침 아주 피곤했다 | She was very tired this morning. | 2026-12-23 |
 | 176 | 내 여동생은 매일 밤 영어를 공부한다 | My sister studies English every night. | 2026-12-23 |
 | 177 | 그는 내일 기차로 서울에 갈 것이다 | He will go to Seoul by train tomorrow. | 2026-12-23 |
+| 178 | 그 소년은 어제 아주 피곤했다 | The boy was very tired yesterday. | 2026-12-24 |
+| 179 | 그 학생들은 내일 버스를 탈 것이다 | The students will take the bus tomorrow. | 2026-12-24 |
+| 180 | 내 부모님은 어제 집에 계셨다 | My parents were at home yesterday. | 2026-12-24 |
+| 181 | 내 남동생은 매일 아침 우유를 마신다 | My brother drinks milk every morning. | 2026-12-24 |
+| 182 | 그녀는 내일 새 가방을 살 것이다 | She will buy a new bag tomorrow. | 2026-12-24 |
+| 183 | 우리는 어제 그 영화를 봤다 | We watched the movie yesterday. | 2026-12-24 |
+| 184 | 그 아이들은 매일 저녁 축구를 한다 | The children play soccer every evening. | 2026-12-24 |
+| 185 | 그는 어제 학교에 걸어갔다 | He walked to school yesterday. | 2026-12-24 |
+| 186 | 그 창문들은 오늘 아침 열려 있었다 | The windows were open this morning. | 2026-12-24 |
+| 187 | 내 여동생은 내일 그 방을 청소할 것이다 | My sister will clean the room tomorrow. | 2026-12-24 |
 
 ---
 
@@ -1245,3 +1255,43 @@ will 뒤       He will go     She will buy
 - `a pizza`도 맞다(한 판). 점심 메뉴로는 `ate pizza`가 더 흔하다
 - 철자 `shone` → `shoe`
 - 10번에서 서울을 `Busan`으로 · "기차로" = `by train`
+
+### 178~187. 시제는 다 맞고 작은 말에서 샜다 (4장 10회차)
+
+분해 **2/2**. 분해 문장의 뼈대를 그대로 조립 1·2번 재료로 썼다.
+
+```
+The boy (sitting on the bench) was very tired.                  → The boy was
+The students (who study in the library) will take the bus tomorrow. → The students will take
+```
+
+| 항목 | 결과 |
+| --- | --- |
+| 조립 문법 (처음 답) | **7/10** |
+| 뼈대에 동사 | **10/10** |
+| 시제 선택 | **10/10** |
+| `take the` 빈칸 짝 대조 | **3/3** |
+| 말하기 3초 | **10/10** |
+
+어제 걸린 자리는 모두 맞았다: `She was`→`The boy was`·`My parents were` · `-s` 직후 `will buy` · 과거 직후 "매일"에 `play`.
+
+**걸린 곳 — 세 개 모두 시제 밖**
+
+```
+2번  take bus              → take the bus     (세 번째 → 빈칸 짝 대조)
+8번  walked at school      → walked to school (움직이면 to, 머물면 at)
+9번  The windows opened    → were open        ("~어 있다"는 상태 = be + 형용사)
+```
+
+```
+학교에 갔다      went to school       ← 움직임
+학교에 있었다    was at school        ← 머무름
+
+열려 있다        The windows are open.
+열려 있었다      The windows were open.
+```
+
+**점수에 넣지 않은 것**
+
+- 3번 "어제"를 `tomorrow`로 씀 — 동사 `were`는 맞음. 문제 단어를 바꿔 쓴 게 세 번째(서울→`Busan`, `next week`→`next month`)
+- 철자 `tate`·`opend`·`tomorrrow`

@@ -204,6 +204,16 @@
 | 185 | 그는 어제 학교에 걸어갔다 | He walked to school yesterday. | 2026-12-24 |
 | 186 | 그 창문들은 오늘 아침 열려 있었다 | The windows were open this morning. | 2026-12-24 |
 | 187 | 내 여동생은 내일 그 방을 청소할 것이다 | My sister will clean the room tomorrow. | 2026-12-24 |
+| 188 | 우리는 어제 학교에 가지 않았다 | We didn't go to school yesterday. | 2026-12-25 |
+| 189 | 그들은 내일 버스를 타지 않을 것이다 | They won't take the bus tomorrow. | 2026-12-25 |
+| 190 | 나는 어제 그 책을 읽었다 | I read the book yesterday. | 2026-12-25 |
+| 191 | 나는 어제 그 책을 읽지 않았다 | I didn't read the book yesterday. | 2026-12-25 |
+| 192 | 우리는 지난 주말에 그 공원에 갔다 | We went to the park last weekend. | 2026-12-25 |
+| 193 | 나는 아침에 TV를 보지 않는다 | I don't watch TV in the morning. | 2026-12-25 |
+| 194 | 그들은 어제 그 식당에서 저녁을 먹었다 | They ate dinner at the restaurant yesterday. | 2026-12-25 |
+| 195 | 우리는 다음 주에 부산에 가지 않을 것이다 | We won't go to Busan next week. | 2026-12-25 |
+| 196 | 나는 매일 버스를 타고 회사에 간다 | I go to work by bus every day. | 2026-12-25 |
+| 197 | 그 아이들은 채소를 먹지 않는다 | The children don't eat vegetables. | 2026-12-25 |
 
 ---
 
@@ -1295,3 +1305,54 @@ The students (who study in the library) will take the bus tomorrow. → The stud
 
 - 3번 "어제"를 `tomorrow`로 씀 — 동사 `were`는 맞음. 문제 단어를 바꿔 쓴 게 세 번째(서울→`Busan`, `next week`→`next month`)
 - 철자 `tate`·`opend`·`tomorrrow`
+
+### 188~197. 부정문 시작 (5장 1회차)
+
+분해 쉬는 회차 — 조립 전 뼈대 찾기 1문항 정답.
+
+```
+The children (playing in the park) looked very happy.    → The children looked · 과거
+```
+
+시제 칸은 셋 중 **하나를 고르는** 칸이다. (세 모양을 다 적었다 — 칸 설명이 모호했다)
+
+**부정은 앞 단어만 바뀐다**
+
+```
+         현재              과거              미래
+평서     I drink           I drank           I will drink
+부정     I don't drink     I didn't drink    I won't drink
+```
+
+`don't` · `didn't` · `won't` 뒤는 원래 모양. 4장의 `will`과 같은 규칙이다.
+
+| 항목 | 결과 |
+| --- | --- |
+| 조립 문법 (처음 답) | **8/10** |
+| 부정문 (`don't`/`didn't`/`won't` + 원래 모양) | **6/6** |
+| 짝 대조 | 5/5 |
+| 말하기 3초 | **10/10** |
+
+처음 배운 날인데 `didn't went`·`won't goes`가 한 번도 나오지 않았다.
+
+**걸린 곳 — 둘 다 부정 밖**
+
+```
+I was read the book yesterday.     → I read the book yesterday.
+I don't watch TV this morning.     → I don't watch TV in the morning.
+```
+
+동사는 하나다. `read`는 과거도 철자가 같고 소리만 바뀐다(/riːd/ → /rɛd/). 과거를 나타내려고 `was`를 붙였다.
+
+```
+in the morning     아침에 (늘)          현재형과 짝
+this morning       오늘 아침 (한 번)     과거형과 짝
+```
+
+**`by bus`도 맞다** — `by` 뒤에는 `the`가 없다. `take the bus`와 둘 다 쓴다.
+
+**점수에 넣지 않은 것**
+
+- "그들은"을 `He`로 씀 (문제 단어 바꿔 쓰기 네 번째)
+- 철자: `Resturant` → `restaurant`(두 번째, 소문자) · `wok` → `work` · `th` → `to`(오타로 봄)
+

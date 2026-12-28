@@ -214,6 +214,16 @@
 | 195 | 우리는 다음 주에 부산에 가지 않을 것이다 | We won't go to Busan next week. | 2026-12-25 |
 | 196 | 나는 매일 버스를 타고 회사에 간다 | I go to work by bus every day. | 2026-12-25 |
 | 197 | 그 아이들은 채소를 먹지 않는다 | The children don't eat vegetables. | 2026-12-25 |
+| 198 | 그 남자는 커피를 마시지 않는다 | The man doesn't drink coffee. | 2026-12-28 |
+| 199 | 그 소녀는 어제 도서관에 갔다 | The girl went to the library yesterday. | 2026-12-28 |
+| 200 | 내 남동생은 우유를 좋아하지 않는다 | My brother doesn't like milk. | 2026-12-28 |
+| 201 | 우리는 어제 버스를 타지 않았다 | We didn't take the bus yesterday. | 2026-12-28 |
+| 202 | 그녀는 매일 아침 학교에 걸어간다 | She walks to school every morning. | 2026-12-28 |
+| 203 | 내 아버지는 고기를 먹지 않는다 | My father doesn't eat meat. | 2026-12-28 |
+| 204 | 그 가게는 오늘 닫혀 있다 | The store is closed today. | 2026-12-28 |
+| 205 | 그들은 내일 서울에 가지 않을 것이다 | They won't go to Seoul tomorrow. | 2026-12-28 |
+| 206 | 내 여동생은 지금 집에 있다 | My sister is at home now. | 2026-12-28 |
+| 207 | 그는 저녁에 TV를 보지 않는다 | He doesn't watch TV in the evening. | 2026-12-28 |
 
 ---
 
@@ -1356,3 +1366,53 @@ this morning       오늘 아침 (한 번)     과거형과 짝
 - "그들은"을 `He`로 씀 (문제 단어 바꿔 쓰기 네 번째)
 - 철자: `Resturant` → `restaurant`(두 번째, 소문자) · `wok` → `work` · `th` → `to`(오타로 봄)
 
+### 198~207. He/She + `doesn't` (5장 2회차)
+
+분해 2문항 정답.
+
+```
+The man (who lives next door) doesn't drink coffee.            → The man doesn't drink
+The girl (sitting by the window) went to the library yesterday. → The girl went
+```
+
+**`-s`는 `does`로 옮겨 간다 — `doesn't`가 있을 때만**
+
+```
+does가 없다   →  -s는 동사에     She goes       He likes
+does가 있다   →  -s는 does에     She doesn't go   He doesn't like
+```
+
+| 항목 | 결과 |
+| --- | --- |
+| 분해 | **2/2** |
+| 짝 대조 | 6/10 (재시도 2/2) |
+| 조립 문법 (처음 답) | **6/10** |
+| 부정 (`doesn't`/`didn't`/`won't` + 원래 모양) | **5/5** |
+| 말하기 3초 | **10/10** |
+
+짝 대조에서는 `doesn't` 규칙을 긍정문까지 넓혔지만(`She go`), 조립에서는 부정 문장 바로 다음에도 `She walks`로 `-s`를 남겼다.
+
+**걸린 곳**
+
+```
+The boy went to library yesterday.        → The girl went to the library yesterday.
+My father doesn't eat the 고기.            → My father doesn't eat meat.
+The store closed today.                   → The store is closed today.
+They didn't watch TV in the evening.      → He doesn't watch TV in the evening.
+```
+
+```
+고기를 안 먹는다       doesn't eat meat        ← 전체, the 없음
+그 고기를 안 먹었다    didn't eat the meat     ← 특정한 것
+
+닫혀 있다 (상태)       The store is closed.    ← 4장 10회차 were open 에 이어 두 번째
+닫았다 (동작)          The store closed at 9.
+
+보지 않는다            He doesn't watch TV.    ← 현재
+보지 않았다            He didn't watch TV.     ← 과거
+```
+
+**점수에 넣지 않은 것**
+
+- 주어 바꿔 쓰기: "소녀"를 `boy`, "그"를 `They` (다섯·여섯 번째)
+- 철자·어휘: `walks` → `works`(일하다), `doesnt`(`'` 빠짐), `meat` 모름

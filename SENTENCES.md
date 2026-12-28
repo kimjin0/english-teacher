@@ -224,6 +224,16 @@
 | 205 | 그들은 내일 서울에 가지 않을 것이다 | They won't go to Seoul tomorrow. | 2026-12-28 |
 | 206 | 내 여동생은 지금 집에 있다 | My sister is at home now. | 2026-12-28 |
 | 207 | 그는 저녁에 TV를 보지 않는다 | He doesn't watch TV in the evening. | 2026-12-28 |
+| 208 | 그녀는 커피를 마시지 않는다 | She doesn't drink coffee. | 2026-12-29 |
+| 209 | 그 창문은 지금 열려 있다 | The window is open now. | 2026-12-29 |
+| 210 | 내 아버지는 매일 아침 신문을 읽는다 | My father reads the newspaper every morning. | 2026-12-29 |
+| 211 | 그 학생들은 어제 학교에 가지 않았다 | The students didn't go to school yesterday. | 2026-12-29 |
+| 212 | 내 남동생은 고기를 좋아한다 | My brother likes meat. | 2026-12-29 |
+| 213 | 그 은행은 일요일마다 닫혀 있다 | The bank is closed on Sundays. | 2026-12-29 |
+| 214 | 그는 버스를 타지 않는다 | He doesn't take the bus. | 2026-12-29 |
+| 215 | 우리는 내일 공원에 가지 않을 것이다 | We won't go to the park tomorrow. | 2026-12-29 |
+| 216 | 그 소녀는 어제 집에 있었다 | The girl was at home yesterday. | 2026-12-29 |
+| 217 | 내 여동생은 오늘 아침밥을 먹지 않았다 | My sister didn't eat breakfast this morning. | 2026-12-29 |
 
 ---
 
@@ -1416,3 +1426,47 @@ They didn't watch TV in the evening.      → He doesn't watch TV in the evening
 
 - 주어 바꿔 쓰기: "소녀"를 `boy`, "그"를 `They` (다섯·여섯 번째)
 - 철자·어휘: `walks` → `works`(일하다), `doesnt`(`'` 빠짐), `meat` 모름
+
+### 208~217. `don't`/`doesn't`/`didn't` 고르기 (5장 3회차)
+
+분해 쉬는 회차 — 조립 전 뼈대 찾기 1문항 정답. 시제 칸에 하나만 골랐다.
+
+```
+The woman (who works at the bank) doesn't eat meat.    → The woman doesn't eat · 현재
+```
+
+| 항목 | 결과 |
+| --- | --- |
+| 짝 대조 (`doesn't`/`-s` · 상태 be동사) | **6/6** |
+| 조립 문법 (처음 답) | **5/10** |
+| 말하기 | 이번부터 아티팩트에서 혼자 (대화에서 뺌) |
+
+짝 대조는 다 맞았지만, `doesn't`가 주어지지 않은 조립에서는 **직접 고르는 것**이 흔들렸다.
+
+**걸린 곳**
+
+```
+She don't drink coffee.                 → She doesn't drink coffee.
+My father read newspaper every day.     → My father reads the newspaper every morning.
+The bank was close sunday.              → The bank is closed on Sundays.
+We will not go to park tomorrow.        → We won't go to the park tomorrow.
+My sister doesn't eat this morning.     → My sister didn't eat breakfast this morning.
+```
+
+```
+주어 하나 (He/She)     doesn't        She doesn't drink.
+주어 여럿·I·You        don't          They don't drink.
+과거 (모두)            didn't         She didn't eat.
+
+닫혀 있다              is closed      ← 현재
+닫혀 있었다            was closed     ← 과거
+
+공원에 가다            go to the park       ← 장소 the (도서관에 이어 두 번째)
+```
+
+**점수에 넣지 않은 것**
+
+- 주어 바꿔 쓰기: "학생들"을 `children` (세 회차 연속)
+- "매일 아침"을 `every day`로
+- "아침을"은 "오늘 아침"으로도 읽혀 `breakfast` 부분은 제외 (문제가 모호했다)
+- `will not go`는 `won't`와 같다 — 맞음

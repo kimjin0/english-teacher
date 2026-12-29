@@ -234,6 +234,16 @@
 | 215 | 우리는 내일 공원에 가지 않을 것이다 | We won't go to the park tomorrow. | 2026-12-29 |
 | 216 | 그 소녀는 어제 집에 있었다 | The girl was at home yesterday. | 2026-12-29 |
 | 217 | 내 여동생은 오늘 아침밥을 먹지 않았다 | My sister didn't eat breakfast this morning. | 2026-12-29 |
+| 218 | 그 남자는 어제 회사에 가지 않았다 | The man didn't go to work yesterday. | 2026-12-29 |
+| 219 | 내 아버지는 커피를 좋아하지 않는다 | My father doesn't like coffee. | 2026-12-29 |
+| 220 | 그녀는 매일 저녁 책을 읽는다 | She reads a book every evening. | 2026-12-29 |
+| 221 | 그 아이들은 우유를 마시지 않는다 | The children don't drink milk. | 2026-12-29 |
+| 222 | 그 도서관은 지금 닫혀 있다 | The library is closed now. | 2026-12-29 |
+| 223 | 우리는 어제 공원에 갔다 | We went to the park yesterday. | 2026-12-29 |
+| 224 | 내 남동생은 오늘 아침 학교에 걸어가지 않았다 | My brother didn't walk to school this morning. | 2026-12-29 |
+| 225 | 그 가게는 어제 열려 있었다 | The store was open yesterday. | 2026-12-29 |
+| 226 | 그는 내일 은행에 가지 않을 것이다 | He won't go to the bank tomorrow. | 2026-12-29 |
+| 227 | 내 어머니는 고기를 먹지 않는다 | My mother doesn't eat meat. | 2026-12-29 |
 
 ---
 
@@ -1470,3 +1480,49 @@ My sister doesn't eat this morning.     → My sister didn't eat breakfast this 
 - "매일 아침"을 `every day`로
 - "아침을"은 "오늘 아침"으로도 읽혀 `breakfast` 부분은 제외 (문제가 모호했다)
 - `will not go`는 `won't`와 같다 — 맞음
+
+### 218~227. `doesn't`/`don't`/`didn't` 직접 고르기 (5장 4회차)
+
+분해 2문항 — 괄호·뼈대는 둘 다 맞음. 1번 시제 칸만 틀림.
+
+```
+The boy (who lives next door) didn't go to school yesterday.   → The boy didn't go · 과거  (현재라고 씀)
+The women (sitting in the park) don't drink coffee.            → The women don't drink · 현재
+```
+
+시제는 **진짜 동사**에서만 읽는다. 괄호 안 `lives`는 현재여도 꾸미는 말이다. `does`는 현재, `did`는 과거.
+
+**고르는 순서**
+
+```
+① 끝말이 "~았다"?          → didn't    (주어 상관없음)
+② 아니면 주어가 한 사람?   → doesn't
+③ 아니면 (여럿·I·You)      → don't
+```
+
+| 항목 | 결과 |
+| --- | --- |
+| 분해 | **1/2** (괄호·뼈대 2/2) |
+| 짝 대조 (직접 고르기 · 장소 `the`) | **4/4 · 4/4** |
+| 조립 문법 (처음 답) | **6/10** |
+| 부정 고르기 (조립) | **6/6** |
+
+**걸린 곳**
+
+```
+My father doesn't likes coffee.     → My father doesn't like coffee.
+She reads book every evening.       → She reads a book every evening.
+The library is close now.           → The library is closed now.
+He won't go to bank tomorrow.       → He won't go to the bank tomorrow.
+```
+
+```
+-s는 한 번만        likes  →  doesn't like
+셀 수 있는 것 하나   a book · a letter        (milk · meat 은 a 없음)
+장소                the bank · the library · the park   (school · work · home 은 없음)
+닫혀 있다           is closed     (close = 가까운)
+```
+
+**점수에 넣지 않은 것**
+
+- 철자: `didnt`(`'` 빠짐) · `ever` → `every` · 분해 뼈대 `woman` → 원문 `women`

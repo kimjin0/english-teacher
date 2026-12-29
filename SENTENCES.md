@@ -244,6 +244,16 @@
 | 225 | 그 가게는 어제 열려 있었다 | The store was open yesterday. | 2026-12-29 |
 | 226 | 그는 내일 은행에 가지 않을 것이다 | He won't go to the bank tomorrow. | 2026-12-29 |
 | 227 | 내 어머니는 고기를 먹지 않는다 | My mother doesn't eat meat. | 2026-12-29 |
+| 228 | 내 여동생은 커피를 좋아하지 않는다 | My sister doesn't like coffee. | 2026-12-29 |
+| 229 | 그는 매일 아침 바나나를 하나 먹는다 | He eats a banana every morning. | 2026-12-29 |
+| 230 | 그 은행은 오늘 닫혀 있다 | The bank is closed today. | 2026-12-29 |
+| 231 | 우리는 어제 도서관에 가지 않았다 | We didn't go to the library yesterday. | 2026-12-29 |
+| 232 | 내 아버지는 TV를 보지 않는다 | My father doesn't watch TV. | 2026-12-29 |
+| 233 | 그녀는 어제 새 가방을 샀다 | She bought a new bag yesterday. | 2026-12-29 |
+| 234 | 그 아이들은 지금 학교에 있다 | The children are at school now. | 2026-12-29 |
+| 235 | 나는 내일 은행에 갈 것이다 | I will go to the bank tomorrow. | 2026-12-29 |
+| 236 | 그 문은 어제 닫혀 있었다 | The door was closed yesterday. | 2026-12-29 |
+| 237 | 내 남동생은 매일 저녁 책을 한 권 읽는다 | My brother reads a book every evening. | 2026-12-29 |
 
 ---
 
@@ -1526,3 +1536,41 @@ He won't go to bank tomorrow.       → He won't go to the bank tomorrow.
 **점수에 넣지 않은 것**
 
 - 철자: `didnt`(`'` 빠짐) · `ever` → `every` · 분해 뼈대 `woman` → 원문 `women`
+
+### 228~237. 약점 정리 회차 — 통과 (5장 5회차)
+
+분해 쉬는 회차 — 뼈대 찾기 1문항. 괄호·뼈대는 맞고 시제 칸만 틀림.
+
+```
+The girl (who studied in the library yesterday) doesn't like coffee.   → The girl doesn't like · 현재  (과거라고 씀)
+```
+
+괄호를 묶었으면 그 안은 가린다. 시제는 진짜 동사에서만 — 바로 확인 2/2.
+
+```
+The man (who lived in Busan last year) works at a bank.        → 현재
+The students (who study every day) didn't come yesterday.      → 과거
+```
+
+| 항목 | 결과 |
+| --- | --- |
+| 짝 대조 (`-s` 떼기 · `closed`/`open`) | **4/4** |
+| 긍정 → 부정 바꾸기 | 3/3 |
+| 조립 문법 (처음 답) | **9/10** — 통과 (연속 1번째) |
+
+지난 회차 약점 네 가지(`doesn't likes`, `reads book`, `is close`, `to bank`)가 모두 맞았다.
+
+**걸린 곳**
+
+```
+My father don't watches TV.     → My father doesn't watch TV.
+```
+
+```
+My father watches TV.           ← -s는 동사에
+My father doesn't watch TV.     ← -s는 does로 옮겨 감
+```
+
+**점수에 넣지 않은 것**
+
+- 철자: `Hr` → `He`

@@ -254,6 +254,16 @@
 | 235 | 나는 내일 은행에 갈 것이다 | I will go to the bank tomorrow. | 2026-12-29 |
 | 236 | 그 문은 어제 닫혀 있었다 | The door was closed yesterday. | 2026-12-29 |
 | 237 | 내 남동생은 매일 저녁 책을 한 권 읽는다 | My brother reads a book every evening. | 2026-12-29 |
+| 238 | 그녀는 오늘 피곤하지 않다 | She isn't tired today. | 2026-12-30 |
+| 239 | 내 남동생은 우유를 마시지 않는다 | My brother doesn't drink milk. | 2026-12-30 |
+| 240 | 그 가게는 어제 열려 있지 않았다 | The store wasn't open yesterday. | 2026-12-30 |
+| 241 | 우리는 어제 학교에 가지 않았다 | We didn't go to school yesterday. | 2026-12-30 |
+| 242 | 그 아이들은 지금 집에 없다 | The children aren't at home now. | 2026-12-30 |
+| 243 | 그는 매일 아침 신문을 읽는다 | He reads the newspaper every morning. | 2026-12-30 |
+| 244 | 그 은행은 오늘 닫혀 있지 않다 | The bank isn't closed today. | 2026-12-30 |
+| 245 | 내 부모님은 어제 집에 없었다 | My parents weren't at home yesterday. | 2026-12-30 |
+| 246 | 그녀는 TV를 보지 않는다 | She doesn't watch TV. | 2026-12-30 |
+| 247 | 나는 내일 공원에 가지 않을 것이다 | I won't go to the park tomorrow. | 2026-12-30 |
 
 ---
 
@@ -1574,3 +1584,57 @@ My father doesn't watch TV.     ← -s는 does로 옮겨 감
 **점수에 넣지 않은 것**
 
 - 철자: `Hr` → `He`
+
+### 238~247. be동사 부정 — 통과, ① 부정 끝 (5장 6회차)
+
+분해 2문항 — 1/2. 괄호·뼈대는 둘 다 맞고, 분해2 시제만 괄호 안을 따라감.
+
+```
+The man (who works at the bank) wasn't at home yesterday.                → The man wasn't · 과거 ✅
+The children (who played in the park yesterday) aren't tired now.        → The children aren't · 현재  (과거라고 씀)
+```
+
+괄호 안에 끌린 게 세 번째라 **진짜 동사를 먼저 적고 시제를 적기**(`동사 → 시제`) — 3/3.
+
+```
+The woman (who visited us yesterday) is a teacher.            is → 현재
+The students (who study here) went home early.                 went → 과거
+The man (who worked in Seoul last year) doesn't drink coffee.  doesn't → 현재
+```
+
+**새로 배운 것: be동사 부정** — 상태(이다·있다·피곤하다)는 `do` 없이 바로 `not`.
+
+```
+동작   He doesn't drink coffee.      They didn't go home.
+상태   He isn't tired.               They weren't at home.
+
+① 동작 동사가 있나?   있으면 → don't / doesn't / didn't
+                     없으면 → isn't / aren't / wasn't / weren't
+② 끝말이 "~았다"?     과거
+③ 주어가 하나? 여럿?
+```
+
+| 항목 | 결과 |
+| --- | --- |
+| 분해 | **1/2** |
+| `동사 → 시제` 연습 | 3/3 |
+| 짝 대조 (be/do 부정) | 2/4 → 3/4 (be/do 고르기는 두 번째 세트 4/4) |
+| 조립 문법 (처음 답) | **8/10** — 통과 (연속 2번째) → **① 부정 끝** |
+
+**걸린 곳**
+
+```
+He reads newspaper every morning.       → He reads the newspaper every morning.
+The bank wasn't closed today.           → The bank isn't closed today.
+```
+
+```
+닫혀 있지 않다      isn't      ← 현재 (~다)
+닫혀 있지 않았다    wasn't     ← 과거 (~았다)
+```
+
+**점수에 넣지 않은 것**
+
+- `My parent were not` → `My parents` (부모님 두 분은 `-s`)
+- 철자: `wans't` → `wasn't`, 문장 첫 글자 `we` → `We`
+- `aren't home` = `aren't at home` (둘 다 맞음)
